@@ -169,14 +169,14 @@ impl Developer for MrNayekOfficial {
 
 <!-- FEATURED-PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/TheAdminOne/TheAdminOne">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=TheAdminOne&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheAdminOne/Happy_Birthday_Ankur">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=Happy_Birthday_Ankur&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne/Happy_Birthday_Ankur">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=Happy_Birthday_Ankur&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheAdminOne/matir-sona">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=matir-sona&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
@@ -366,19 +366,19 @@ impl Developer for MrNayekOfficial {
 
 ### Top Starred Repositories
 
-- [TheAdminOne](https://github.com/TheAdminOne/TheAdminOne) - 0 stars
 - [matir-sona](https://github.com/TheAdminOne/matir-sona) - 0 stars
 - [Proposal](https://github.com/TheAdminOne/Proposal) - 0 stars
 - [recipe-site](https://github.com/TheAdminOne/recipe-site) - 0 stars
 - [work-repo](https://github.com/TheAdminOne/work-repo) - 0 stars
+- [student-data](https://github.com/TheAdminOne/student-data) - 0 stars
 
 ### Recently Updated Repositories
 
-- [TheAdminOne](https://github.com/TheAdminOne/TheAdminOne) - pushed 2026-12-13
 - [matir-sona](https://github.com/TheAdminOne/matir-sona) - pushed 2026-12-12
 - [Proposal](https://github.com/TheAdminOne/Proposal) - pushed 2026-12-12
 - [recipe-site](https://github.com/TheAdminOne/recipe-site) - pushed 2026-12-12
 - [work-repo](https://github.com/TheAdminOne/work-repo) - pushed 2026-12-12
+- [student-data](https://github.com/TheAdminOne/student-data) - pushed 2026-12-12
 
 ### Recent Public Activity
 

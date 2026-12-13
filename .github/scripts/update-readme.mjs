@@ -72,6 +72,11 @@ function formatEvent(event) {
   return `- [${when}] ${type} in \`${repo}\``;
 }
 
+// `<user>/<user>` — the repo that renders this README.
+function isProfileRepo(repo) {
+  return repo.name.toLowerCase() === username.toLowerCase();
+}
+
 function rankFeaturedRepos(repos) {
   if (repos.length === 0) return [];
   if (repos.length <= 3) return repos;
@@ -133,7 +138,10 @@ function buildAutoSection({ user, repos, events }) {
   const nonForkOwned = owned.filter((repo) => !repo.fork);
 
   const totalStars = nonForkOwned.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
-  const topRepos = [...nonForkOwned]
+  // The profile repo (`user/user`) is pushed by this workflow every 6 hours, so it would
+  // otherwise always rank as the most recently updated repo. List real projects instead.
+  const listed = nonForkOwned.filter((repo) => !isProfileRepo(repo));
+  const topRepos = [...listed]
     .sort((a, b) => {
       if ((b.stargazers_count || 0) !== (a.stargazers_count || 0)) {
         return (b.stargazers_count || 0) - (a.stargazers_count || 0);
@@ -142,7 +150,7 @@ function buildAutoSection({ user, repos, events }) {
     })
     .slice(0, 5);
 
-  const latestRepos = [...nonForkOwned]
+  const latestRepos = [...listed]
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
     .slice(0, 5);
 
@@ -220,7 +228,7 @@ const [user, repos, events] = await Promise.all([
 
 const autoBlock = buildAutoSection({ user, repos, events });
 const owned = repos.filter((repo) => repo.owner?.login?.toLowerCase() === username.toLowerCase() && !repo.fork);
-const featuredBlock = buildFeaturedProjectsSection(owned);
+const featuredBlock = buildFeaturedProjectsSection(owned.filter((repo) => !isProfileRepo(repo)));
 
 let updatedReadme = readme.replace(/<!-- FEATURED-PROJECTS:START -->[\s\S]*?<!-- FEATURED-PROJECTS:END -->/, featuredBlock);
 updatedReadme = updatedReadme.replace(/<!-- AUTO-DATA:START -->[\s\S]*?<!-- AUTO-DATA:END -->/, autoBlock);
