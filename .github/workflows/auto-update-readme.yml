@@ -36,6 +36,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: TheFriendOfficial
+          PROJECT_OWNERS: TheAdminOne,MrNayekOfficial
+          FEATURED_REPOS: TheAdminOne/matir-sona,TheAdminOne/recipe-site,TheAdminOne/termux-proot-manager
+          EXCLUDE_REPOS: Copy,c-language
 
       - name: Commit changes
         run: |

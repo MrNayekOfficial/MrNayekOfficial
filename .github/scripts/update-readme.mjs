@@ -3,6 +3,25 @@ import { readFile, writeFile } from "node:fs/promises";
 const username = process.env.GH_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "TheFriendOfficial";
 const token = process.env.GITHUB_TOKEN;
 
+const csv = (value) =>
+  (value || "")
+    .split(",")
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+// The account that renders this README does not have to be the account that holds the
+// projects. `PROJECT_OWNERS` lists the accounts whose public repositories are showcased;
+// the live snapshot (followers, repos, updated) always describes `GH_USERNAME`.
+const projectOwners = csv(process.env.PROJECT_OWNERS);
+const owners = projectOwners.length > 0 ? projectOwners : [username];
+
+// Optional explicit pins, `owner/repo`. Ordered, and never ranked, so a dud repository
+// cannot out-rank a real project just because it was pushed more recently.
+const featuredPins = csv(process.env.FEATURED_REPOS);
+
+// Repositories to keep out of every generated list (empty repositories, placeholders).
+const excludedRepos = new Set(csv(process.env.EXCLUDE_REPOS).map((name) => name.toLowerCase()));
+
 if (!token) {
   throw new Error("GITHUB_TOKEN is required.");
 }
@@ -72,37 +91,42 @@ function formatEvent(event) {
   return `- [${when}] ${type} in \`${repo}\``;
 }
 
-// `<user>/<user>` — the repo that renders this README.
+// `<user>/<user>` — a repo that renders its owner's README, never a project.
 function isProfileRepo(repo) {
-  return repo.name.toLowerCase() === username.toLowerCase();
+  const owner = repo.owner?.login || "";
+  return repo.name.toLowerCase() === owner.toLowerCase();
 }
 
-function rankFeaturedRepos(repos) {
-  if (repos.length === 0) return [];
-  if (repos.length <= 3) return repos;
+function isExcluded(repo) {
+  return (
+    excludedRepos.has(repo.name.toLowerCase()) || excludedRepos.has((repo.full_name || "").toLowerCase())
+  );
+}
 
-  // Diversity strategy: most starred, most recently pushed, most watched
-  const byStars = [...repos].sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0));
-  const byRecent = [...repos].sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
-  const byWatchers = [...repos].sort((a, b) => (b.watchers_count || 0) - (a.watchers_count || 0));
+function showcaseRepo(repo) {
+  return !repo.fork && !repo.isEmpty && !isProfileRepo(repo) && !isExcluded(repo);
+}
 
-  const featured = [];
-  const seen = new Set();
-
-  for (const candidate of [byStars[0], byRecent[0], byWatchers[0], ...byStars]) {
-    if (candidate && !seen.has(candidate.name)) {
-      featured.push(candidate);
-      seen.add(candidate.name);
-    }
-    if (featured.length >= 3) break;
+// REST has no `isEmpty`, and `size` rounds small repositories down to 0 KB, so nothing in
+// a repository listing proves it has commits. Ask for one commit instead. Only ever called
+// for the handful of repositories that are about to be pinned.
+async function hasCommits(repo) {
+  try {
+    const commits = await gh(`/repos/${repo.full_name}/commits?per_page=1`);
+    return Array.isArray(commits) && commits.length > 0;
+  } catch (error) {
+    // An empty repository answers 409 "Git Repository is empty." Anything else (rate limit,
+    // transient failure) must not silently drop a real project.
+    return !/empty/i.test(error.message);
   }
-
-  return featured;
 }
 
 function buildFeaturedProjectsSection(repos) {
   const lines = [];
-  const featured = rankFeaturedRepos(repos);
+  const featured = repos;
+  // Where "see all projects" points: the first project owner, falling back to the
+  // account that renders this README.
+  const seeAllOwner = featured[0]?.owner?.login || owners[0] || username;
 
   lines.push("<!-- FEATURED-PROJECTS:START -->");
 
@@ -110,10 +134,11 @@ function buildFeaturedProjectsSection(repos) {
     lines.push("<p align=\"center\">No featured repositories available yet.</p>");
   } else {
     for (const repo of featured) {
+      const owner = repo.owner?.login || username;
       lines.push("<p align=\"center\">");
       lines.push(`  <a href=\"${repo.html_url}\">`);
       lines.push(
-        `    <img width=\"95%\" src=\"https://github-readme-stats.vercel.app/api/pin/?username=${username}&repo=${encodeURIComponent(repo.name)}&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff\" />`
+        `    <img width=\"95%\" src=\"https://github-readme-stats.vercel.app/api/pin/?username=${owner}&repo=${encodeURIComponent(repo.name)}&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff\" />`
       );
       lines.push("  </a>");
       lines.push("</p>");
@@ -122,7 +147,7 @@ function buildFeaturedProjectsSection(repos) {
   }
 
   lines.push("<p align=\"center\">");
-  lines.push(`  <a href=\"https://github.com/${username}?tab=repositories\">`);
+  lines.push(`  <a href=\"https://github.com/${seeAllOwner}?tab=repositories\">`);
   lines.push(
     "    <img src=\"https://img.shields.io/badge/SEE%20ALL%20PROJECTS-081018?style=for-the-badge&logo=github&logoColor=13ffb1\" />"
   );
@@ -134,13 +159,9 @@ function buildFeaturedProjectsSection(repos) {
 }
 
 function buildAutoSection({ user, repos, events }) {
-  const owned = repos.filter((repo) => repo.owner?.login?.toLowerCase() === username.toLowerCase());
-  const nonForkOwned = owned.filter((repo) => !repo.fork);
+  const listed = repos.filter(showcaseRepo);
 
-  const totalStars = nonForkOwned.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
-  // The profile repo (`user/user`) is pushed by this workflow every 6 hours, so it would
-  // otherwise always rank as the most recently updated repo. List real projects instead.
-  const listed = nonForkOwned.filter((repo) => !isProfileRepo(repo));
+  const totalStars = listed.reduce((sum, repo) => sum + (repo.stargazers_count || 0), 0);
   const topRepos = [...listed]
     .sort((a, b) => {
       if ((b.stargazers_count || 0) !== (a.stargazers_count || 0)) {
@@ -164,7 +185,7 @@ function buildAutoSection({ user, repos, events }) {
   lines.push(`- Followers: ${toK(user.followers || 0)}`);
   lines.push(`- Following: ${toK(user.following || 0)}`);
   lines.push(`- Public repos: ${toK(user.public_repos || 0)}`);
-  lines.push(`- Total stars (owned repos): ${toK(totalStars)}`);
+  lines.push(`- Total stars (all projects): ${toK(totalStars)}`);
   lines.push(`- Profile updated: ${dateOnly(user.updated_at)}`);
   lines.push("");
   lines.push("### Top Starred Repositories");
@@ -220,15 +241,39 @@ if (!readme.includes("<!-- FEATURED-PROJECTS:START -->") || !readme.includes("<!
   throw new Error("README markers FEATURED-PROJECTS:START/END not found.");
 }
 
-const [user, repos, events] = await Promise.all([
+async function fetchPin(pin) {
+  try {
+    return await gh(`/repos/${pin}`);
+  } catch (error) {
+    console.warn(`featured repo skipped: ${pin} (${error.message})`);
+    return null;
+  }
+}
+
+const [user, projectRepos, events] = await Promise.all([
   gh(`/users/${username}`),
-  getAllRepos(username),
+  Promise.all(owners.map((owner) => getAllRepos(owner))).then((pages) => pages.flat()),
   gh(`/users/${username}/events/public?per_page=20`),
 ]);
 
-const autoBlock = buildAutoSection({ user, repos, events });
-const owned = repos.filter((repo) => repo.owner?.login?.toLowerCase() === username.toLowerCase() && !repo.fork);
-const featuredBlock = buildFeaturedProjectsSection(owned.filter((repo) => !isProfileRepo(repo)));
+const autoBlock = buildAutoSection({ user, repos: projectRepos, events });
+
+const pinned = featuredPins.length
+  ? (await Promise.all(featuredPins.map(fetchPin))).filter(Boolean)
+  : [...projectRepos].sort((a, b) => {
+      if ((b.stargazers_count || 0) !== (a.stargazers_count || 0)) {
+        return (b.stargazers_count || 0) - (a.stargazers_count || 0);
+      }
+      return new Date(b.pushed_at) - new Date(a.pushed_at);
+    });
+
+const candidates = pinned
+  .filter(showcaseRepo)
+  .slice(0, featuredPins.length ? featuredPins.length : 3);
+
+const featuredBlock = buildFeaturedProjectsSection(
+  (await Promise.all(candidates.map(async (repo) => ((await hasCommits(repo)) ? repo : null)))).filter(Boolean)
+);
 
 let updatedReadme = readme.replace(/<!-- FEATURED-PROJECTS:START -->[\s\S]*?<!-- FEATURED-PROJECTS:END -->/, featuredBlock);
 updatedReadme = updatedReadme.replace(/<!-- AUTO-DATA:START -->[\s\S]*?<!-- AUTO-DATA:END -->/, autoBlock);

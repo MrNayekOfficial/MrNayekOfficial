@@ -169,25 +169,25 @@ impl Developer for MrNayekOfficial {
 
 <!-- FEATURED-PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/TheFriendOfficial.github.io">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=TheFriendOfficial.github.io&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheAdminOne/matir-sona">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=matir-sona&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/c-language">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=c-language&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheAdminOne/recipe-site">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=recipe-site&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/Copy">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Copy&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheAdminOne/termux-proot-manager">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=termux-proot-manager&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial?tab=repositories">
+  <a href="https://github.com/TheAdminOne?tab=repositories">
     <img src="https://img.shields.io/badge/SEE%20ALL%20PROJECTS-081018?style=for-the-badge&logo=github&logoColor=13ffb1" />
   </a>
 </p>
@@ -360,21 +360,25 @@ impl Developer for MrNayekOfficial {
 - Profile: [@TheFriendOfficial](https://github.com/TheFriendOfficial)
 - Followers: 12
 - Following: 15
-- Public repos: 4
-- Total stars (owned repos): 0
+- Public repos: 2
+- Total stars (all projects): 0
 - Profile updated: 2026-12-13
 
 ### Top Starred Repositories
 
-- [TheFriendOfficial.github.io](https://github.com/TheFriendOfficial/TheFriendOfficial.github.io) - 0 stars
-- [c-language](https://github.com/TheFriendOfficial/c-language) - 0 stars
-- [Copy](https://github.com/TheFriendOfficial/Copy) - 0 stars
+- [matir-sona](https://github.com/TheAdminOne/matir-sona) - 0 stars
+- [Proposal](https://github.com/TheAdminOne/Proposal) - 0 stars
+- [recipe-site](https://github.com/TheAdminOne/recipe-site) - 0 stars
+- [work-repo](https://github.com/TheAdminOne/work-repo) - 0 stars
+- [student-data](https://github.com/TheAdminOne/student-data) - 0 stars
 
 ### Recently Updated Repositories
 
-- [TheFriendOfficial.github.io](https://github.com/TheFriendOfficial/TheFriendOfficial.github.io) - pushed 2026-12-13
-- [c-language](https://github.com/TheFriendOfficial/c-language) - pushed 2026-10-05
-- [Copy](https://github.com/TheFriendOfficial/Copy) - pushed 2026-09-26
+- [matir-sona](https://github.com/TheAdminOne/matir-sona) - pushed 2026-12-12
+- [Proposal](https://github.com/TheAdminOne/Proposal) - pushed 2026-12-12
+- [recipe-site](https://github.com/TheAdminOne/recipe-site) - pushed 2026-12-12
+- [work-repo](https://github.com/TheAdminOne/work-repo) - pushed 2026-12-12
+- [student-data](https://github.com/TheAdminOne/student-data) - pushed 2026-12-12
 
 ### Recent Public Activity
 
