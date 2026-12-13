@@ -169,20 +169,20 @@ impl Developer for MrNayekOfficial {
 
 <!-- FEATURED-PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/Happy_Birthday_Ankur">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Happy_Birthday_Ankur&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/TheFriendOfficial.github.io">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=TheFriendOfficial.github.io&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/matir-sona">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=matir-sona&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/c-language">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=c-language&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheFriendOfficial/Proposal">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Proposal&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/Copy">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Copy&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
@@ -357,36 +357,28 @@ impl Developer for MrNayekOfficial {
 <!-- AUTO-DATA:START -->
 ### Live Account Snapshot
 
-- Profile: [@TheAdminOne](https://github.com/TheFriendOfficial)
-- Followers: 0
-- Following: 1
-- Public repos: 12
+- Profile: [@TheFriendOfficial](https://github.com/TheFriendOfficial)
+- Followers: 12
+- Following: 15
+- Public repos: 4
 - Total stars (owned repos): 0
 - Profile updated: 2026-12-13
 
 ### Top Starred Repositories
 
-- [matir-sona](https://github.com/TheFriendOfficial/matir-sona) - 0 stars
-- [Proposal](https://github.com/TheFriendOfficial/Proposal) - 0 stars
-- [recipe-site](https://github.com/TheFriendOfficial/recipe-site) - 0 stars
-- [work-repo](https://github.com/TheFriendOfficial/work-repo) - 0 stars
-- [student-data](https://github.com/TheFriendOfficial/student-data) - 0 stars
+- [TheFriendOfficial.github.io](https://github.com/TheFriendOfficial/TheFriendOfficial.github.io) - 0 stars
+- [c-language](https://github.com/TheFriendOfficial/c-language) - 0 stars
+- [Copy](https://github.com/TheFriendOfficial/Copy) - 0 stars
 
 ### Recently Updated Repositories
 
-- [matir-sona](https://github.com/TheFriendOfficial/matir-sona) - pushed 2026-12-12
-- [Proposal](https://github.com/TheFriendOfficial/Proposal) - pushed 2026-12-12
-- [recipe-site](https://github.com/TheFriendOfficial/recipe-site) - pushed 2026-12-12
-- [work-repo](https://github.com/TheFriendOfficial/work-repo) - pushed 2026-12-12
-- [student-data](https://github.com/TheFriendOfficial/student-data) - pushed 2026-12-12
+- [TheFriendOfficial.github.io](https://github.com/TheFriendOfficial/TheFriendOfficial.github.io) - pushed 2026-12-13
+- [c-language](https://github.com/TheFriendOfficial/c-language) - pushed 2026-10-05
+- [Copy](https://github.com/TheFriendOfficial/Copy) - pushed 2026-09-26
 
 ### Recent Public Activity
 
-- [2026-12-12] PublicEvent in `TheAdminOne/Happy_Birthday_Ankur`
-- [2026-12-12] PublicEvent in `TheAdminOne/Proposal`
-- [2026-12-12] PublicEvent in `TheAdminOne/recipe-site`
-- [2026-11-16] PushEvent in `TheAdminOne/Assignment-hack-Burdwan-University` (branch sync)
-- [2026-11-16] PushEvent in `TheAdminOne/Assignment-hack-Burdwan-University` (branch sync)
+- No recent public activity found.
 
 _This section is auto-updated every 6 hours by GitHub Actions._
 <!-- AUTO-DATA:END -->
