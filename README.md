@@ -33,10 +33,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne?tab=repositories">
+  <a href="https://github.com/TheFriendOfficial?tab=repositories">
     <img src="https://img.shields.io/badge/%E2%AD%90_STAR_MY_REPOS-ffcb2b?style=for-the-badge&labelColor=0b1020&logo=github&logoColor=ffcb2b" />
   </a>
-  <a href="https://github.com/TheAdminOne?tab=followers">
+  <a href="https://github.com/TheFriendOfficial?tab=followers">
     <img src="https://img.shields.io/badge/FOLLOW_THE_JOURNEY-00e7ff?style=for-the-badge&labelColor=0b1020&logo=github&logoColor=00e7ff" />
   </a>
 </p>
@@ -98,10 +98,10 @@ status: "Active - Shipping weekly"
 ```
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TheAdminOne&label=PROFILE+SCANS&color=00e7ff&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/TheAdminOne?label=OPERATORS&style=for-the-badge&color=00ff88&labelColor=0b1020&logo=github&logoColor=00ff88" />
+  <img src="https://komarev.com/ghpvc/?username=TheFriendOfficial&label=PROFILE+SCANS&color=00e7ff&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/TheFriendOfficial?label=OPERATORS&style=for-the-badge&color=00ff88&labelColor=0b1020&logo=github&logoColor=00ff88" />
   <br/>
-  <img src="https://img.shields.io/github/stars/TheAdminOne?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=ffcb2b&labelColor=0b1020&logo=github&logoColor=ffcb2b" />
+  <img src="https://img.shields.io/github/stars/TheFriendOfficial?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=ffcb2b&labelColor=0b1020&logo=github&logoColor=ffcb2b" />
 </p>
 
 <p align="center">
@@ -169,25 +169,25 @@ impl Developer for MrNayekOfficial {
 
 <!-- FEATURED-PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/TheAdminOne/Happy_Birthday_Ankur">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=Happy_Birthday_Ankur&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/Happy_Birthday_Ankur">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Happy_Birthday_Ankur&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne/matir-sona">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=matir-sona&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/matir-sona">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=matir-sona&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne/Proposal">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheAdminOne&repo=Proposal&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
+  <a href="https://github.com/TheFriendOfficial/Proposal">
+    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=TheFriendOfficial&repo=Proposal&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne?tab=repositories">
+  <a href="https://github.com/TheFriendOfficial?tab=repositories">
     <img src="https://img.shields.io/badge/SEE%20ALL%20PROJECTS-081018?style=for-the-badge&logo=github&logoColor=13ffb1" />
   </a>
 </p>
@@ -202,41 +202,41 @@ impl Developer for MrNayekOfficial {
 ## 〔 PROOF OF WORK 〕
 
 <p align="center">
-  <img width="95%" src="https://github-readme-stats.vercel.app/api?username=TheAdminOne&show_icons=true&theme=radical&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff&cache_seconds=21600" />
+  <img width="95%" src="https://github-readme-stats.vercel.app/api?username=TheFriendOfficial&show_icons=true&theme=radical&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff&cache_seconds=21600" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=TheAdminOne&theme=radical&hide_border=true&background=0d1117&ring=00ffff&fire=ff0066&currStreakLabel=00ffff&cache_seconds=21600" />
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=TheFriendOfficial&theme=radical&hide_border=true&background=0d1117&ring=00ffff&fire=ff0066&currStreakLabel=00ffff&cache_seconds=21600" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheAdminOne&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=ffffff&cache_seconds=21600" />
+  <img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheFriendOfficial&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=ffffff&cache_seconds=21600" />
 </p>
 
 ## 〔 ACTIVITY GRAPH 〕
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheAdminOne&theme=react-dark&bg_color=0d1117&color=00ffff&line=ff0066&point=ffffff&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheFriendOfficial&theme=react-dark&bg_color=0d1117&color=00ffff&line=ff0066&point=ffffff&hide_border=true" />
 </p>
 
 ## 〔 CONTRIBUTION SNAKE 〕
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheAdminOne/TheAdminOne/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheAdminOne/TheAdminOne/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Activity Fallback" src="https://github-readme-activity-graph.vercel.app/graph?username=TheAdminOne&theme=react-dark&bg_color=0d1117&color=00ffff&line=ff0066&point=ffffff&area=true&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheFriendOfficial/TheFriendOfficial/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheFriendOfficial/TheFriendOfficial/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Activity Fallback" src="https://github-readme-activity-graph.vercel.app/graph?username=TheFriendOfficial&theme=react-dark&bg_color=0d1117&color=00ffff&line=ff0066&point=ffffff&area=true&hide_border=true" />
   </picture>
 </p>
 
 ## 〔 DOMINANCE BOARD 〕
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheAdminOne&theme=github_dark" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheFriendOfficial&theme=github_dark" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheAdminOne&theme=github_dark" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TheFriendOfficial&theme=github_dark" />
 </p>
 
 <br/>
@@ -268,9 +268,9 @@ impl Developer for MrNayekOfficial {
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/TheAdminOne?label=OPERATORS&style=for-the-badge&color=00ff88&labelColor=0b1020&logo=github&logoColor=00ff88" />
-  <img src="https://img.shields.io/github/stars/TheAdminOne?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=ffcb2b&labelColor=0b1020&logo=github&logoColor=ffcb2b" />
-  <img src="https://komarev.com/ghpvc/?username=TheAdminOne&label=PROFILE%20SCANS&color=00e7ff&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/TheFriendOfficial?label=OPERATORS&style=for-the-badge&color=00ff88&labelColor=0b1020&logo=github&logoColor=00ff88" />
+  <img src="https://img.shields.io/github/stars/TheFriendOfficial?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=ffcb2b&labelColor=0b1020&logo=github&logoColor=ffcb2b" />
+  <img src="https://komarev.com/ghpvc/?username=TheFriendOfficial&label=PROFILE%20SCANS&color=00e7ff&style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -288,7 +288,7 @@ impl Developer for MrNayekOfficial {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-trophies.vercel.app/?username=TheAdminOne&theme=radical&no-frame=true&no-bg=true&margin-w=9&margin-h=9&column=3" alt="GitHub Trophy Board" />
+  <img width="100%" src="https://github-trophies.vercel.app/?username=TheFriendOfficial&theme=radical&no-frame=true&no-bg=true&margin-w=9&margin-h=9&column=3" alt="GitHub Trophy Board" />
 </p>
 
 <p align="center">
@@ -297,7 +297,7 @@ impl Developer for MrNayekOfficial {
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne?tab=repositories">
+  <a href="https://github.com/TheFriendOfficial?tab=repositories">
     <img src="https://img.shields.io/badge/UNLOCK%20MORE%20WINS-VIEW%20ALL%20REPOSITORIES-0b1020?style=for-the-badge&logo=github&logoColor=00e7ff" />
   </a>
 </p>
@@ -357,7 +357,7 @@ impl Developer for MrNayekOfficial {
 <!-- AUTO-DATA:START -->
 ### Live Account Snapshot
 
-- Profile: [@TheAdminOne](https://github.com/TheAdminOne)
+- Profile: [@TheAdminOne](https://github.com/TheFriendOfficial)
 - Followers: 0
 - Following: 1
 - Public repos: 12
@@ -366,19 +366,19 @@ impl Developer for MrNayekOfficial {
 
 ### Top Starred Repositories
 
-- [matir-sona](https://github.com/TheAdminOne/matir-sona) - 0 stars
-- [Proposal](https://github.com/TheAdminOne/Proposal) - 0 stars
-- [recipe-site](https://github.com/TheAdminOne/recipe-site) - 0 stars
-- [work-repo](https://github.com/TheAdminOne/work-repo) - 0 stars
-- [student-data](https://github.com/TheAdminOne/student-data) - 0 stars
+- [matir-sona](https://github.com/TheFriendOfficial/matir-sona) - 0 stars
+- [Proposal](https://github.com/TheFriendOfficial/Proposal) - 0 stars
+- [recipe-site](https://github.com/TheFriendOfficial/recipe-site) - 0 stars
+- [work-repo](https://github.com/TheFriendOfficial/work-repo) - 0 stars
+- [student-data](https://github.com/TheFriendOfficial/student-data) - 0 stars
 
 ### Recently Updated Repositories
 
-- [matir-sona](https://github.com/TheAdminOne/matir-sona) - pushed 2026-12-12
-- [Proposal](https://github.com/TheAdminOne/Proposal) - pushed 2026-12-12
-- [recipe-site](https://github.com/TheAdminOne/recipe-site) - pushed 2026-12-12
-- [work-repo](https://github.com/TheAdminOne/work-repo) - pushed 2026-12-12
-- [student-data](https://github.com/TheAdminOne/student-data) - pushed 2026-12-12
+- [matir-sona](https://github.com/TheFriendOfficial/matir-sona) - pushed 2026-12-12
+- [Proposal](https://github.com/TheFriendOfficial/Proposal) - pushed 2026-12-12
+- [recipe-site](https://github.com/TheFriendOfficial/recipe-site) - pushed 2026-12-12
+- [work-repo](https://github.com/TheFriendOfficial/work-repo) - pushed 2026-12-12
+- [student-data](https://github.com/TheFriendOfficial/student-data) - pushed 2026-12-12
 
 ### Recent Public Activity
 
@@ -433,7 +433,7 @@ _This section is auto-updated every 6 hours by GitHub Actions._
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne?tab=repositories">
+  <a href="https://github.com/TheFriendOfficial?tab=repositories">
     <img src="https://img.shields.io/badge/%E2%AD%90%20STAR%20A%20REPOSITORY-FFCB2B?style=for-the-badge&logo=github&logoColor=black" />
   </a>
 </p>
@@ -448,7 +448,7 @@ _This section is auto-updated every 6 hours by GitHub Actions._
 ## 〔 OPEN CHANNEL 〕
 
 <p align="center">
-  <a href="https://github.com/TheAdminOne"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ffff" /></a>
+  <a href="https://github.com/TheFriendOfficial"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ffff" /></a>
   <a href="https://www.linkedin.com/in/mrnayekofficial"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00aaff" /></a>
   <br/>
   <a href="https://x.com/MrNayekOfficial"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-0d1117?style=for-the-badge&logo=x&logoColor=ffffff" /></a>

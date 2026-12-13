@@ -35,7 +35,7 @@ jobs:
         run: node .github/scripts/update-readme.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USERNAME: TheAdminOne
+          GH_USERNAME: TheFriendOfficial
 
       - name: Commit changes
         run: |
