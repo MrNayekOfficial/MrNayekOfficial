@@ -1,6 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const username = process.env.GH_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "TheFriendOfficial";
+const username = process.env.GH_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || "MrNayekOfficial";
 const token = process.env.GITHUB_TOKEN;
 
 const csv = (value) =>

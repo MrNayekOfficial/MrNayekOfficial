@@ -35,9 +35,9 @@ jobs:
         run: node .github/scripts/update-readme.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USERNAME: TheFriendOfficial
-          PROJECT_OWNERS: TheAdminOne,MrNayekOfficial
-          FEATURED_REPOS: TheAdminOne/matir-sona,TheAdminOne/recipe-site,TheAdminOne/termux-proot-manager
+          GH_USERNAME: MrNayekOfficial
+          PROJECT_OWNERS: MrNayekOfficial
+          FEATURED_REPOS: MrNayekOfficial/roadsafe-digital-horn,MrNayekOfficial/watersense-wqi,MrNayekOfficial/esp32-wifi-ble-security-toolkit
           EXCLUDE_REPOS: Copy,c-language
 
       - name: Commit changes
