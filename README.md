@@ -106,24 +106,7 @@ I’m a CS student who likes learning by building. Most of my work is around C/P
 ## 〔 FEATURED PROJECTS 〕
 
 <!-- FEATURED-PROJECTS:START -->
-<p align="center">
-  <a href="https://github.com/MrNayekOfficial/roadsafe-digital-horn">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=MrNayekOfficial&repo=roadsafe-digital-horn&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MrNayekOfficial/watersense-wqi">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=MrNayekOfficial&repo=watersense-wqi&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MrNayekOfficial/esp32-wifi-ble-security-toolkit">
-    <img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=MrNayekOfficial&repo=esp32-wifi-ble-security-toolkit&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=ff0066&text_color=ffffff" />
-  </a>
-</p>
-
+<p align="center">No featured repositories available yet.</p>
 <p align="center">
   <a href="https://github.com/MrNayekOfficial?tab=repositories">
     <img src="https://img.shields.io/badge/SEE%20ALL%20PROJECTS-081018?style=for-the-badge&logo=github&logoColor=13ffb1" />
@@ -181,29 +164,27 @@ I’m a CS student who likes learning by building. Most of my work is around C/P
 ### Live Account Snapshot
 
 - Profile: [@MrNayekOfficial](https://github.com/MrNayekOfficial)
-- Followers: 0
-- Following: 0
+- Followers: 12
+- Following: 15
 - Public repos: 2
 - Total stars (all projects): 0
-- Profile updated: 2026-12-18
+- Profile updated: 2026-12-13
 
 ### Top Starred Repositories
 
-- [roadsafe-digital-horn](https://github.com/MrNayekOfficial/roadsafe-digital-horn) - 0 stars
-- [watersense-wqi](https://github.com/MrNayekOfficial/watersense-wqi) - 0 stars
-- [esp32-wifi-ble-security-toolkit](https://github.com/MrNayekOfficial/esp32-wifi-ble-security-toolkit) - 0 stars
 - [MrNayekOfficial.github.io](https://github.com/MrNayekOfficial/MrNayekOfficial.github.io) - 0 stars
 
 ### Recently Updated Repositories
 
-- [roadsafe-digital-horn](https://github.com/MrNayekOfficial/roadsafe-digital-horn) - pushed 2026-12-14
-- [watersense-wqi](https://github.com/MrNayekOfficial/watersense-wqi) - pushed 2026-12-13
-- [esp32-wifi-ble-security-toolkit](https://github.com/MrNayekOfficial/esp32-wifi-ble-security-toolkit) - pushed 2026-12-13
 - [MrNayekOfficial.github.io](https://github.com/MrNayekOfficial/MrNayekOfficial.github.io) - pushed 2026-12-13
 
 ### Recent Public Activity
 
-- _Auto-updated by GitHub Actions._
+- [2026-12-13] CreateEvent (branch) in `MrNayekOfficial/MrNayekOfficial`
+- [2026-12-13] CreateEvent (branch) in `MrNayekOfficial/MrNayekOfficial`
+- [2026-12-13] CreateEvent (branch) in `MrNayekOfficial/MrNayekOfficial.github.io`
+- [2026-12-13] PushEvent in `MrNayekOfficial/MrNayekOfficial.github.io` (branch sync)
+- [2026-12-13] PushEvent in `MrNayekOfficial/MrNayekOfficial.github.io` (branch sync)
 
 _This section is auto-updated every 6 hours by GitHub Actions._
 <!-- AUTO-DATA:END -->
